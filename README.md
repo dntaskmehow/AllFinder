@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="lib/banner_logo.png" alt="AllFinder banner" width="100%">
+</div>
+<div align="center">
   <h1>🔎 AllFinder</h1>
   <h3>Subdomain discovery, live asset probing, and reconnaissance reporting</h3>
   <p><strong>A standalone Python engine with a Bash launcher for authorized security assessment.</strong></p>
